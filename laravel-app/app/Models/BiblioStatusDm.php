@@ -1,0 +1,19 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class BiblioStatusDm extends Model
+{
+    protected $table = 'biblio_status_dm';
+    protected $primaryKey = 'code';
+    public $incrementing = false;
+    public $timestamps = false;
+
+    protected $fillable = [
+        'code',
+        'description',
+        'default_flg',
+    ];
+}
